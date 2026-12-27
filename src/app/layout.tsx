@@ -5,20 +5,20 @@ import ErrorReporter from "@/components/ErrorReporter";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "Home Depot Gift Card",
-  description: "Participate in the Home Depot Rewards program and get a chance to claim a $1000 gift card.",
+  title: "Five Guys Gift Card",
+  description: "Participate in the Five Guys Rewards program and get a chance to claim a $1000 gift card.",
     icons: {
     icon: [
-      { url: "/homedepotlogo.jpeg", type: "image/png" },
+      { url: "/fglogo.png", type: "image/png" },
     ],
-    shortcut: "/homedepotlogo.jpeg",
+    shortcut: "/fglogo.png",
     apple: [
-      { url: "/homedepotlogo.jpeg", sizes: "500x500", type: "image/png" },
+      { url: "/fglogo.png", sizes: "500x500", type: "image/png" },
     ],
     other: [
       {
         rel: "apple-touch-icon-precomposed",
-        url: "/homedepotlogo.jpeg",
+        url: "/fglogo.png",
       },
     ],
   },
